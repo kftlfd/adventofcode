@@ -199,8 +199,5 @@ func main() {
 	p1 := findCoord(input, "SHOVEL")
 	fmt.Printf("Part 1: %v,%v\n", p1.r, p1.c)
 
-	// p2 := findCoord(input, "X")
-	// fmt.Printf("Part 2: %v,%v\n", p2.r, p2.c)
-
 	fmt.Printf("time: %dμs\n", time.Since(start).Microseconds())
 }
